@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\gitpr5.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03C28B31-8F27-4BE2-AF60-A7D815E8F769}|gitpr5.2.vcxproj|D:\\university\\gitpr5.2\\gitpr5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{03C28B31-8F27-4BE2-AF60-A7D815E8F769}|gitpr5.2.vcxproj|solutionrelative:gitpr5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "gitpr5.2.cpp",
+              "DocumentMoniker": "D:\\university\\gitpr5.2\\gitpr5.2.cpp",
+              "RelativeDocumentMoniker": "gitpr5.2.cpp",
+              "ToolTip": "D:\\university\\gitpr5.2\\gitpr5.2.cpp",
+              "RelativeToolTip": "gitpr5.2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-21T16:12:27.849Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

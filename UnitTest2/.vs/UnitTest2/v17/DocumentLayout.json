@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\gitpr5..2\\UnitTest2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCFBE0F3-24A0-4A8D-8F00-9CA0A7E50E16}|UnitTest2.vcxproj|D:\\university\\gitpr5..2\\UnitTest2\\UnitTest2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FCFBE0F3-24A0-4A8D-8F00-9CA0A7E50E16}|UnitTest2.vcxproj|solutionrelative:UnitTest2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\university\\gitpr5.2\\gitpr5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "gitpr5.2.cpp",
+              "DocumentMoniker": "D:\\university\\gitpr5.2\\gitpr5.2.cpp",
+              "RelativeDocumentMoniker": "..\\..\\gitpr5.2\\gitpr5.2.cpp",
+              "ToolTip": "D:\\university\\gitpr5.2\\gitpr5.2.cpp",
+              "RelativeToolTip": "..\\..\\gitpr5.2\\gitpr5.2.cpp",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-21T21:09:05.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest2.cpp",
+              "DocumentMoniker": "D:\\university\\gitpr5..2\\UnitTest2\\UnitTest2.cpp",
+              "RelativeDocumentMoniker": "UnitTest2.cpp",
+              "ToolTip": "D:\\university\\gitpr5..2\\UnitTest2\\UnitTest2.cpp",
+              "RelativeToolTip": "UnitTest2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-21T21:07:17.38Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
